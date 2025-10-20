@@ -1,0 +1,5 @@
+Name,Device Type,Company Name,OS,Classification,KB Article,Latest Patch Title,Last Assessed,Latest Patch Release Date,Patch Status,NOC Recommends
+Server-01,Laptop,CompanyX,Windows 10,Security,KB5012345,Windows Update March 2025,2025-10-10,2025-03-14,Installed,Yes
+Server-02,Server,CompanyX,Windows Server 2019,Security,KB5016789,Critical Vulnerability Patch,2025-10-11,2025-04-01,Failed,Yes
+Server-03,Desktop,CompanyY,Windows 11,Feature,KB5023456,Feature Update,2025-10-09,2025-05-10,Installed,No
+Server-04,Server,CompanyZ,Windows Server 2016,Security,KB5039876,Monthly Rollup,2025-10-12,2025-06-01,Failed,Yes
